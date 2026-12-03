@@ -147,6 +147,16 @@ class PermalinkServiceTest {
                 .isInstanceOf(NotFoundException.class);
         assertThatThrownBy(() -> permalinkService.delete(CAREERS, stranger))
                 .isInstanceOf(NotFoundException.class);
+        assertThatThrownBy(() -> permalinkService.check(CAREERS, stranger))
+                .isInstanceOf(NotFoundException.class);
+        // Editing by id, whatever employer is passed alongside, and creating for an employer not theirs.
+        assertThatThrownBy(() -> permalinkService.save(CAREERS, acme, "Taken", null, "evil.ch", null, stranger))
+                .isInstanceOf(NotFoundException.class);
+        assertThatThrownBy(() -> permalinkService.save(null, acme, "Planted", null, "evil.ch", null, stranger))
+                .isInstanceOf(NotFoundException.class);
+        Permalink untouched = permalinkRepo.findById(CAREERS).orElseThrow();
+        assertThat(untouched.getWebsiteHost()).isNotEqualTo("evil.ch");
+        assertThat(untouched.getFeed().getId()).isEqualTo(FEED_ENGINEERING);
     }
 
     @Test
