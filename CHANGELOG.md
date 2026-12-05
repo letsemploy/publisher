@@ -8,6 +8,12 @@ Section numbers such as §5.6 refer to the specification in [`docs/SPEC.md`](doc
 
 ## [Unreleased]
 
+### Changed
+
+- Tabler 1.8: green, red, azure and warning colours are darker, so light text reads on them, and
+  light badges write their text in a darker shade of their colour in the light theme and a lighter
+  one in the dark theme.
+
 ## [2.1.0] - 2026-11-28
 
 ### Changed
