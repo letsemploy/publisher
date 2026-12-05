@@ -18,8 +18,6 @@
     /** Reveal controls that only make sense once this module is running. */
     const revealEnhancedControls = (root = document) => {
         root.querySelectorAll('[data-enhanced]').forEach((el) => el.removeAttribute('hidden'));
-        // And the reverse: a fallback that this module makes unnecessary.
-        root.querySelectorAll('[data-without-js]').forEach((el) => el.setAttribute('hidden', ''));
         // Tabs (spec 7.23): until now every pane showed, for a page without JavaScript.
         root.querySelectorAll('[data-tabs]').forEach((el) => el.classList.add('tabs-enhanced'));
     };

@@ -103,6 +103,13 @@
     display: none;
 }
 
+/* A fallback for a page without JavaScript (spec 7.1), such as the employer switcher's
+   button: theme.js marks <html> before the first paint, so it never shows, not even for a
+   frame after an htmx swap. */
+.js [data-without-js] {
+    display: none;
+}
+
 /* A picture inside a Tabler avatar (spec 7.27): Tabler styles only a background
    image, which would need a style attribute the CSP forbids (spec 9.4). */
 .avatar > img {
@@ -110,6 +117,15 @@
     height: 100%;
     object-fit: cover;
     border-radius: inherit;
+}
+
+/* A readable dark light badge (spec 7.6), the "Inactive" status. Tabler tints it with
+   --tblr-dark, which the dark theme does not lighten, so it all but vanished on a dark
+   surface. Tinting with the body text colour works in both themes. */
+.badge.bg-dark-lt {
+    color: var(--tblr-body-color) !important;
+    background-color: color-mix(in oklab, var(--tblr-body-color) 14%, transparent) !important;
+    border-color: color-mix(in oklab, var(--tblr-body-color) 25%, transparent) !important;
 }
 
 /* Field groups of a form (spec 7.7): one fieldset each, in the page's card or the modal

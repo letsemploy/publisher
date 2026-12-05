@@ -14,6 +14,11 @@
     'use strict';
 
     const root = document.documentElement;
+    // Scripts run: app.css hides the fallbacks for a page without JavaScript by this,
+    // before the first paint and on every boosted page after it. Hidden by app.js
+    // instead, they showed for a frame after each swap and moved the sidebar.
+    root.classList.add('js');
+
     if (root.getAttribute('data-bs-theme') !== 'auto') {
         return;
     }

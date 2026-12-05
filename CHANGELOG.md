@@ -8,6 +8,12 @@ Section numbers such as §5.6 refer to the specification in [`docs/SPEC.md`](doc
 
 ## [Unreleased]
 
+### Fixed
+
+- The sidebar no longer jumps when moving to another screen: the employer switcher's button for
+  browsers without JavaScript showed for a frame after every page change.
+- The "Inactive" status badge is readable again in the dark theme.
+
 ## [2.1.1] - 2026-12-05
 
 ### Changed
