@@ -8,6 +8,8 @@ Section numbers such as §5.6 refer to the specification in [`docs/SPEC.md`](doc
 
 ## [Unreleased]
 
+## [2.1.2] - 2026-12-05
+
 ### Fixed
 
 - The sidebar no longer jumps when moving to another screen: the employer switcher's button for
@@ -490,7 +492,8 @@ Section numbers such as §5.6 refer to the specification in [`docs/SPEC.md`](doc
 - MariaDB, or SQLite for a single instance.
 - English and German.
 
-[Unreleased]: https://github.com/letsemploy/publisher/compare/v2.1.1...HEAD
+[Unreleased]: https://github.com/letsemploy/publisher/compare/v2.1.2...HEAD
+[2.1.2]: https://github.com/letsemploy/publisher/compare/v2.1.1...v2.1.2
 [2.1.1]: https://github.com/letsemploy/publisher/compare/v2.1.0...v2.1.1
 [2.1.0]: https://github.com/letsemploy/publisher/compare/v2.0.0...v2.1.0
 [2.0.0]: https://github.com/letsemploy/publisher/compare/v1.10.0...v2.0.0
